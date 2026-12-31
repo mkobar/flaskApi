@@ -1,7 +1,7 @@
 amqp==5.4.2
 appdirs==1.4.4
 atomicwrites==1.4.1
-attrs==26.1.0
+attrs==26.2.0
 bandit==1.9.4
 beautifulsoup4==4.15.0
 billiard==4.3.2
